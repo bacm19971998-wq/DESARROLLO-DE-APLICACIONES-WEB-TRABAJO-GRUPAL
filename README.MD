@@ -10,7 +10,7 @@ Repositorio oficial del equipo de trabajo de la asignatura de **Desarrollo de Ap
 |---|---|
 | **Anahí Carolina Chang Loor** | Miembro del equipo |
 | **René Gabriel Espinoza Alava** | Miembro del equipo |
-| **Darwin Diodoro Choez Gonzáles** | Miembro del equipo |
+| **Darwin Diodoro Chóez González** | Miembro del equipo |
 | **Brayan Alexander Cedeño Murillo** | Miembro del equipo |
 
 ---
